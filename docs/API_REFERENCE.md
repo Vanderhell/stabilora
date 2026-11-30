@@ -1,4 +1,4 @@
-﻿# Stabilora API reference
+# Stabilora API reference
 
 The public C99 surface contains six callable functions. Include paths are rooted at `include/`. Each output contract below follows the public header and implementation. Calls do not allocate memory or retain hidden state.
 
@@ -51,15 +51,6 @@ if (stabilora_checked_shl_u32(3u, 4u, &result)) {
 
 For CMake use `find_package(Stabilora CONFIG REQUIRED)` and link `Stabilora::Stabilora`. For direct C99 integration, compile the operation's `src/stabilora_*.c` file and any dependency listed above.
 
-## Migration from 0.1.x
+## Compatibility note
 
-Version 0.2.0 changes the source and ABI names; no legacy aliases are exported.
-
-| Previous symbol | Current symbol |
-|---|---|
-| `pc_control_output_clamp_i32` | `stabilora_control_output_clamp_i32` |
-| `pc_debounce_counter_bool` | `stabilora_debounce_counter_bool` |
-| `pc_debounce_dual_threshold_i32` | `stabilora_debounce_dual_threshold_i32` |
-| `pc_hist_clip_limit_u32` | `stabilora_hist_clip_limit_u32` |
-| `pc_checked_shl_u32` | `stabilora_checked_shl_u32` |
-| `pc_timeout_backoff_cap_u32` | `stabilora_timeout_backoff_cap_u32` |
+Version 0.2.0 changes the source and ABI identifiers. The library does not export compatibility aliases. Update integrations to the current `stabilora_*` declarations and `stabilora/...` include paths shown above.
