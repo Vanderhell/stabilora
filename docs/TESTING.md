@@ -30,7 +30,7 @@ The CMake strict setting uses `-Wall -Wextra -Wpedantic -Werror` on GCC/Clang an
 | GCC ASan | NOT RUN: Windows MinGW runtime `libasan` is missing; WSL process creation returned `E_ACCESSDENIED` |
 | GCC UBSan | NOT RUN: Windows MinGW runtime `libubsan` is missing; WSL process creation returned `E_ACCESSDENIED` |
 
-The Clang sanitizer runs above instrument the current namespaced implementation. The earlier 2026 report also contains sanitizer results for the pre-namespace revision; they are historical and are not used for this table.
+The Clang sanitizer runs above instrument the current implementation. The earlier 2026 report also contains sanitizer results for an earlier source revision; those results are historical and are not used for this table.
 
 ## Integration checks
 
