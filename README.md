@@ -51,7 +51,7 @@ For direct C99 integration, include only the operation header and compile its ma
 
 ## Validation status
 
-Six of six public APIs have standalone test executables. Current GCC, ClangCL and MSVC Debug/Release validation is summarized in [TESTING.md](docs/TESTING.md). Historical ESP32-S3 evidence covers the six pre-productization APIs; current revision is HW NOT VERIFIED. Performance, isolated flash and RAM, and stack measurements have not been made.
+Six of six public APIs have standalone test executables. Current GCC, ClangCL and MSVC Debug/Release validation is summarized in [TESTING.md](docs/TESTING.md). Historical ESP32-S3 evidence covers all six API checks; the current source revision is **HW NOT VERIFIED**. Performance, isolated flash and RAM, and stack measurements have not been made.
 
 ## License
 

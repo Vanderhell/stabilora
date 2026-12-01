@@ -42,7 +42,7 @@ GCC 16.1 Release verified:
 
 ## ESP32-S3
 
-**Current product revision: HW NOT VERIFIED.** A historical report dated 2026-11-10 records representative checks for all six pre-namespace APIs on an ESP32-S3 revision v0.2 at 240 MHz using Arduino-ESP32 3.3.10. It reported a successful device marker. The report predates the public namespace/file migration and has not been repeated against this source revision. It was a correctness workload, not a performance or footprint measurement. No current board was programmed for this revision.
+Current source revision: **HW NOT VERIFIED**. A historical report dated 2026-11-10 records representative checks for all six APIs on an ESP32-S3 at 240 MHz using Arduino-ESP32 3.3.10. That run was a correctness workload, not a performance or footprint measurement, and it does not validate the current source revision.
 
 ## Reproduce
 

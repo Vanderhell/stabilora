@@ -1,6 +1,6 @@
 ﻿# Audit register — Stabilora v0.2.0
 
-Audit scope: all six public headers and implementations, migrated tests, CMake, CI, release documentation, and license metadata. Source audit covers full representable domains by range reasoning plus boundary and deterministic tests; it is not a formal proof for all possible call histories.
+Audit scope: all six public headers and implementations, tests, CMake, documentation, and license metadata. Source audit covers full representable domains by range reasoning plus boundary and deterministic tests; it is not a formal proof for all possible call histories.
 
 | API | Result | Confirmed defect | Validation focus |
 |---|---|---|---|
@@ -24,4 +24,4 @@ No production algorithm defect was confirmed; no algorithm changes were made. Te
 
 ## Build and release checks
 
-See [TESTING.md](TESTING.md) for exact compiler versions, commands and executed results. C99 remains the public language contract. Historical target validation reported all six pre-productization APIs on an ESP32-S3 v0.2 at 240 MHz. Current namespaced revision is HW NOT VERIFIED. Performance and isolated footprint remain unmeasured.
+See [TESTING.md](TESTING.md) for exact compiler versions, commands and executed results. C99 remains the public language contract. Historical ESP32-S3 validation covered all six APIs on a 240 MHz device. Current source revision: **HW NOT VERIFIED**. Performance and isolated footprint remain unmeasured.
