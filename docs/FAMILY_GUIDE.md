@@ -1,4 +1,4 @@
-﻿# Stabilora family guide
+# Stabilora family guide
 
 Stabilora provides six independent control and signal-conditioning operations: scalar output clamping, boolean debounce, dual-threshold hysteresis, fixed-size histogram clipping, checked unsigned shifts, and capped exponential timeout backoff.
 
@@ -20,5 +20,3 @@ Stabilora provides six independent control and signal-conditioning operations: s
 | `stabilora/control/hist_clip_limit_u32.h` | `stabilora_hist_clip_limit_u32` | Clip 256 bins and report excess | `test_004_hist_clip_limit_u32.c` |
 | `stabilora/control/checked_shl_u32.h` | `stabilora_checked_shl_u32` | Exact checked `uint32_t` left shift | `test_006_checked_shl_u32.c` |
 | `stabilora/control/timeout_backoff_cap_u32.h` | `stabilora_timeout_backoff_cap_u32` | Return capped exponential backoff | `test_005_timeout_backoff_cap_u32.c` |
-
-See [API_REFERENCE.md](API_REFERENCE.md) for contracts, [TESTING.md](TESTING.md) for actual host and historical hardware evidence, and [AUDIT.md](AUDIT.md) for range analysis.
